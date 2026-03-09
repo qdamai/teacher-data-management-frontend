@@ -1,0 +1,16 @@
+/*
+ * -----------------------------------------------------------------------------------
+ * FOLDER ASSETS: Tempat menyimpan file-file statis seperti Gambar, Logo, dan CSS Utama.
+ * -----------------------------------------------------------------------------------
+ * File: src/assets/main.css
+ * File ini adalah file gaya (style) utama. 
+ * Kita menggunakan library CSS bernama 'Tailwind CSS'.
+ * Tiga baris di bawah ini adalah "Mantra Perintah" untuk mengaktifkan Tailwind.
+ */
+
+/* 
+ * Memasukkan Tailwind CSS menggunakan sintaks versi 4.
+ * Perintah @import ini menggantikan @tailwind directives lama
+ * dan secara otomatis didukung oleh VS Code tanpa error 'Unknown at rule'.
+ */
+@import "tailwindcss";

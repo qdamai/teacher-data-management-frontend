@@ -1,0 +1,5 @@
+[
+  { "id": 1, "name": "Budi Santoso", "nip": "198001012005011001", "subject": "Matematika", "status": "Aktif" },
+  { "id": 2, "name": "Siti Aminah", "nip": "198205102008012003", "subject": "Bahasa Indonesia", "status": "Non-Aktif" },
+  { "id": 3, "name": "Ahmad Fauzi", "nip": "198503152010011002", "subject": "Fisika", "status": "Aktif" }
+]
